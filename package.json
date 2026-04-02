@@ -1,0 +1,19 @@
+{
+  "name": "finance-data-processing-backend",
+  "version": "1.0.0",
+  "description": "Backend assignment for finance data processing and access control",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test --test-isolation=none"
+  },
+  "keywords": [
+    "backend",
+    "finance",
+    "rbac",
+    "sqlite"
+  ],
+  "author": "",
+  "license": "MIT"
+}

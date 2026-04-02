@@ -1,0 +1,6 @@
+node_modules/
+data/
+.env
+coverage/
+smoke*.db
+smoke*.db-journal
